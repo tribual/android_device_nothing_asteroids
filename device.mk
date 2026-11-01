@@ -125,7 +125,11 @@ PRODUCT_PACKAGES += \
     android.hardware.boot-service.qti.recovery
 
 # Camera
-$(call inherit-product, vendor/nothing/camera/nothing-camera.mk)
+$(call inherit-product-if-exists, vendor/nothing/camera/nothing-camera.mk)
+
+# Glyph lights for Nothing Camera
+PRODUCT_PACKAGES += \
+    libglyph_lights_shim
 
 # Camera
 PRODUCT_COPY_FILES += \
