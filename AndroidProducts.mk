@@ -4,4 +4,4 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/voltage_asteroids.mk
+    $(LOCAL_DIR)/bootleg_asteroids.mk
